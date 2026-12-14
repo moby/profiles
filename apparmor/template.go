@@ -10,10 +10,10 @@ import (
 
 // NOTE: This profile is replicated in containerd and libpod. If you make a
 //       change to this profile, please make follow-up PRs to those projects so
-//       that these rules can be synchronised (because any issue with this
+//       that these rules can be synchronized (because any issue with this
 //       profile will likely affect libpod and containerd).
 
-// baseTemplate defines the default apparmor profile for containers.
+// baseTemplate defines the default AppArmor profile for containers.
 //
 // It explicitly sets the AppArmor ABI to 3.0. In AppArmor ABI higher than 4.0,
 // "network" no longer includes "network unix", resulting in access to unix sockets
